@@ -27,11 +27,7 @@ DishDash is a responsive online food ordering application developed using React.
 * Git & GitHub
 
 ## 🚀 Live Demo
-
-🔗 Add your Netlify/Vercel deployment link here.
-
-## 📷 Screenshots
-
+https://feasto-site.netlify.app/
 
 ## 💻 Installation
 
